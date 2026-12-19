@@ -1,6 +1,6 @@
 ---
 name: sigmaos-amiga-screensaver-maintenance
-description: Maintain SigmaOS-amiga-screensaver (sigmaos): Maintain SigmaOS-amiga-screensaver implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-amiga-screensaver (sigmaos): Maintain SigmaOS-amiga-screensaver implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-amiga-screensaver Maintenance & Parity Skill
