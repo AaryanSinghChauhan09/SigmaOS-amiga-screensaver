@@ -51,8 +51,8 @@ Wiki documentation is available in the SigmaOS Wiki Staging repository:
 
 Related SigmaOS **sigmaos** repositories:
 
-- [SigmaOS-aether](../SigmaOS-aether/README.md) — SigmaOS-aether
-- [SigmaOS-aether.nvim](../SigmaOS-aether.nvim/README.md) — SigmaOS-aether.nvim
-- [SigmaOS-app-env](../SigmaOS-app-env/README.md) — SigmaOS-app-env
-- [SigmaOS-archs](../SigmaOS-archs/README.md) — SigmaOS-archs
-- [SigmaOS-audio-tuner](../SigmaOS-audio-tuner/README.md) — SigmaOS-audio-tuner
+- [SigmaOS-aether](https://github.com/AaryanSinghChauhan09/SigmaOS-aether) — SigmaOS-aether
+- [SigmaOS-aether.nvim](https://github.com/AaryanSinghChauhan09/SigmaOS-aether.nvim) — SigmaOS-aether.nvim
+- [SigmaOS-app-env](https://github.com/AaryanSinghChauhan09/SigmaOS-app-env) — SigmaOS-app-env
+- [SigmaOS-archs](https://github.com/AaryanSinghChauhan09/SigmaOS-archs) — SigmaOS-archs
+- [SigmaOS-audio-tuner](https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner) — SigmaOS-audio-tuner
