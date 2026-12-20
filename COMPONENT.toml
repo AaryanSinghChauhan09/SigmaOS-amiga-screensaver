@@ -1,5 +1,6 @@
 [component]
 name = "amiga-screensaver"
+description = "> Forked from AaryanSinghChauhan09/SigmaOS-amiga-screensaver (MIT). See `SIGMAOS_FORK.md`"
 id = "sigmaos-amiga-screensaver"
 kind = "component"
 license = "GPL-3.0-or-later"
