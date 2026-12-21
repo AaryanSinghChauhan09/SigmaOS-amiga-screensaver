@@ -1,6 +1,6 @@
 [component]
 name = "amiga-screensaver"
-description = "SigmaOS component (fork of omacom upstream)"
+description = "Amiga demo screensaver component — plays packaged FS-UAE demo disks under /usr/share when selected in Appearance > Branding > Screensaver"
 id = "sigmaos-amiga-screensaver"
 kind = "component"
 license = "GPL-3.0-or-later"

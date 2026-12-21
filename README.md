@@ -1,7 +1,5 @@
 # SigmaOS amiga-screensaver
 
-> Forked from AaryanSinghChauhan09/SigmaOS-amiga-screensaver (MIT). See `SIGMAOS_FORK.md`.
-
 The demos SigmaOS plays when Amiga Demos is chosen as the screensaver, in Appearance > Branding > Screensaver. They are packaged as `sigmaos-amiga-screensaver`, which installs them under `/usr/share/sigmaos-amiga-screensaver/demos` and pulls in FS-UAE to play them.
 
 Each demo is a directory holding the original disk images under `media/`, an FS-UAE configuration and a saved state under `variants/`, and a `config.json` naming them. The saved state is taken once the demo is playing, so the screensaver starts mid-demo with no disk loading. Every configuration uses FS-UAE's built-in AROS Kickstart, so no Commodore ROM is needed.

@@ -1,7 +1,5 @@
 # SigmaOS-amiga-screensaver
 
-> Forked from AaryanSinghChauhan09/SigmaOS-amiga-screensaver (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-amiga-screensaver` is a SigmaOS component repository. It follows the fleet-wide
