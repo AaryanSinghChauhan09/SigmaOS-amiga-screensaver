@@ -1,6 +1,6 @@
 # SigmaOS-amiga-screensaver Component Wiki
 
-SigmaOS SigmaOS-amiga-screensaver component
+Amiga demo screensaver component — plays packaged FS-UAE demo disks under /usr/share when selected in Appearance > Branding > Screensaver
 
 ## Overview
 
