@@ -6,7 +6,7 @@ Amiga demo screensaver component — plays packaged FS-UAE demo disks under /usr
 
 SigmaOS-amiga-screensaver is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-amiga-screensaver`
 
 **Depends on:** (none)
 
