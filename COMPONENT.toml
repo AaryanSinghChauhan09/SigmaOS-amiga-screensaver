@@ -1,5 +1,5 @@
 [component]
-name = "amiga-screensaver"
+name = "SigmaOS-amiga-screensaver"
 description = "Amiga demo screensaver component — plays packaged FS-UAE demo disks under /usr/share when selected in Appearance > Branding > Screensaver"
 id = "sigmaos-amiga-screensaver"
 kind = "component"
